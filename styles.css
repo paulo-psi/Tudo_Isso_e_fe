@@ -159,7 +159,9 @@ a {
    1. Hero Section (Sem menu de navegação no topo — Zero links de fuga)
    ========================================================================== */
 .hero {
-  background: linear-gradient(180deg, var(--bg-hero-wash) 0%, var(--bg-primary) 100%);
+  background:
+    radial-gradient(ellipse 75% 55% at 78% 22%, rgba(255, 174, 123, 0.16) 0%, transparent 70%),
+    linear-gradient(180deg, var(--bg-hero-wash) 0%, var(--bg-primary) 100%);
   padding-block: clamp(2rem, 5vw, 4.5rem) clamp(3.25rem, 5.5vw, 5rem);
   border-block-end: 1px solid var(--border-subtle);
 }
@@ -312,10 +314,12 @@ a {
 .btn--primary {
   background-color: var(--accent-cta);
   color: #FFFFFF;
+  box-shadow: 0 4px 14px rgba(135, 20, 25, 0.24);
 }
 
 .btn--primary:hover {
   background-color: var(--accent-cta-hover);
+  box-shadow: 0 8px 22px rgba(135, 20, 25, 0.32);
   transform: translateY(-1px);
 }
 
@@ -763,6 +767,11 @@ a {
   object-position: center top;
   mix-blend-mode: multiply;
   filter: sepia(0.08) saturate(0.92) contrast(1.03);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.author-portrait:hover img {
+  transform: scale(1.018);
 }
 
 .author-bio {
