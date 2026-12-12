@@ -11,7 +11,7 @@
   <meta property="og:type" content="book">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Tudo isso é fé! — A história do Terreiro de Umbanda do Pai Maneco">
-  <meta property="og:description" content="Pré-venda oficial por Edgar Cavalli Junior (Editora Mironga). Apoie a 1ª edição autografada com entrega prevista para março de 2027, na grande festa de lançamento.">
+  <meta property="og:description" content="Pré-venda oficial por Edgar Cavalli Junior (Editora Mironga). Entrega: mar/2027.">
   <meta property="og:url" content="https://tudoissoefe.com.br/">
   <meta property="og:image" content="https://tudoissoefe.com.br/assets/og-share.jpg">
   <meta property="og:image:width" content="1200">
@@ -30,6 +30,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./styles.css">
+
+  <!-- Analytics opcional sem cookies (LGPD): descomente e informe seu código GoatCounter -->
+  <!-- <script data-goatcounter="https://SEU_CODIGO.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script> -->
 
   <!-- Schema.org Book (JSON-LD) -->
   <script type="application/ld+json">
@@ -305,8 +308,8 @@
             </div>
 
             <ol class="checkout-steps">
-              <li>Copie o código PIX abaixo (ou escaneie o QR Code no computador) para pagar o valor da opção escolhida.</li>
-              <li>Envie o comprovante pelo WhatsApp <strong>41 98436-5153</strong> com seus dados de contato e sua opção de apoio.</li>
+              <li>Copie o código PIX abaixo (ou escaneie o QR Code no computador) e confira na tela do banco o favorecido <strong>EDGAR CAVALLI JUNIOR</strong> antes de confirmar.</li>
+              <li>Envie o comprovante definitivo (não agendado) pelo WhatsApp <strong>41 98436-5153</strong> com seus dados de contato e sua opção de apoio. A reserva é confirmada após a compensação do PIX.</li>
             </ol>
 
             <div class="pix-qr-box">
@@ -333,7 +336,7 @@
                 value="00020101021126360014br.gov.bcb.pix0114+55419843651535204000053039865802BR5920EDGAR CAVALLI JUNIOR6008BRASILIA62080504SXQR63042E7E"
                 aria-label="Código PIX Copia e Cola"
               >
-              <button type="button" id="copy-pix-btn" class="btn btn--secondary btn--full">
+              <button type="button" id="copy-pix-btn" class="btn btn--secondary btn--full" data-goatcounter-click="copiar-pix">
                 Copiar código PIX
               </button>
               <div id="pix-feedback" class="status-feedback" role="status" aria-live="polite"></div>
@@ -345,6 +348,7 @@
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn--primary btn--full"
+              data-goatcounter-click="clique-whatsapp"
             >
               Enviar comprovante no WhatsApp (41 98436-5153)
             </a>
@@ -477,7 +481,46 @@
       </div>
     </section>
 
-    <!-- 6. CTA FINAL -->
+    <!-- 6. DÚVIDAS FREQUENTES (FAQ) -->
+    <section id="duvidas" class="section section--alt" aria-labelledby="faq-titulo" data-component-id="faq-section">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="faq-titulo" class="section-title">Dúvidas frequentes sobre a pré-venda</h2>
+        </header>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Quando e onde recebo meu exemplar?</summary>
+            <p>
+              A entrega está prevista para <strong>março de 2027, na grande festa de lançamento</strong>. Quem optar pelo envio pelos Correios receberá o código de rastreio assim que a postagem for realizada.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como funciona o valor do frete pelos Correios?</summary>
+            <p>
+              Os valores das opções de apoio não incluem o frete. Ao enviar seu comprovante pelo WhatsApp <strong>(41) 98436-5153</strong> com seu CEP, informamos o valor exato do envio pelos Correios (exceto no combo de R$150, exclusivo para retirada na festa).
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O pagamento via PIX manual é seguro?</summary>
+            <p>
+              Sim. O QR Code e o código Copia e Cola apontam diretamente para a chave oficial de <strong>Edgar Cavalli Junior</strong> (+55 41 98436-5153). Confira sempre o nome do favorecido no aplicativo do seu banco antes de confirmar e envie o comprovante definitivo (não agendado).
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Posso alterar minha opção ou solicitar cancelamento?</summary>
+            <p>
+              Sim. Antes do envio ou da retirada na festa, basta entrar em contato pelo WhatsApp <strong>(41) 98436-5153</strong> para ajustar sua opção de apoio ou solicitar o cancelamento integral, além da garantia legal de 7 dias após o recebimento.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CTA FINAL -->
     <section class="section final-cta" aria-labelledby="cta-final-titulo" data-component-id="final-cta-footer">
       <div class="container">
         <div class="final-cta__inner">
