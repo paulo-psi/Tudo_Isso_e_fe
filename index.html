@@ -421,14 +421,17 @@
       <div class="container">
         <div class="author-layout reveal-on-scroll">
           <figure class="author-portrait">
-            <svg viewBox="0 0 320 400" role="img" aria-label="Espaço reservado para fotografia oficial de Edgar Cavalli Junior (substituir por assets/autor.webp)">
-              <rect width="320" height="400" fill="#F8EBDB"/>
-              <circle cx="160" cy="142" r="54" fill="#DFCBB5"/>
-              <path d="M74 332c0-48 38-86 86-86s86 38 86 86" fill="#DFCBB5"/>
-              <text x="160" y="368" text-anchor="middle" fill="#4A3F3A" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="600">
-                [PLACEHOLDER: Foto do Autor]
-              </text>
-            </svg>
+            <picture>
+              <source srcset="./assets/autor.webp" type="image/webp">
+              <img
+                src="./assets/autor.jpg"
+                alt="Retrato de Edgar Cavalli Junior, autor do livro Tudo isso é fé!"
+                width="640"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
           </figure>
 
           <div>
