@@ -68,6 +68,11 @@ def test_static_files_seo_and_pix_integrity() -> None:
     assert "<nav" not in html.lower(), "Menu de navegação no topo é proibido"
     assert 'src=""' not in html, "Proibido <img src=''> fantasma"
     assert "https://tudoissoefe.com.br/" in html
+    assert "1987" not in html, "Data 1987 deve permanecer removida"
+    assert "[PLACEHOLDER — Endosso" not in html, "Placeholders de endossos devem permanecer removidos"
+    assert "O começo na Faculdade Espírita" in html
+    assert "Carmen Silvia" in html
+    assert "Coordenador de Planejamento e Compras da Secretaria de Educação do Paraná" in html
 
     # Garantir que referências locais são relativas (./) e não absolutas (/)
     local_refs = re.findall(r'(?:href|src)="([^"]+)"', html)
