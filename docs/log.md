@@ -2,9 +2,9 @@
 
 ## Handoff Rápido
 - **Última Atualização:** 2026-12-12
-- **Status:** **Concluído e Verificado (5/5 Pytest + Playwright em 3 viewports)** — Pronto para `git push` no GitHub Pages (`https://paulo-psi.github.io/Tudo_Isso_e_fe/`).
+- **Status:** **Publicado na HostGator (`https://tudoissoefe.com.br/`) e GitHub Pages (`https://paulo-psi.github.io/Tudo_Isso_e_fe/`) — `5/5` Pytest E2E + Auditoria Profunda OK.**
 - **Próximos Passos:**
-  1. Publicar no GitHub (`gh repo create paulo-psi/Tudo_Isso_e_fe --public --source=. --remote=origin --push`) e ativar Pages em `main / (root)`.
+  1. Aguardar propagação DNS do Registro.br (`ns00096.hostgator.com.br` / `ns00097.hostgator.com.br`) e emissão automática do AutoSSL.
   2. Substituir os 3 placeholders de endossos, foto do autor (`assets/autor.webp`) e ID Formspree (`SEU_FORM_ID`) quando recebidos.
 
 ## Histórico de Sessões
