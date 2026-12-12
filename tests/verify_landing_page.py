@@ -67,7 +67,7 @@ def test_static_files_seo_and_pix_integrity() -> None:
     html = (ROOT / "index.html").read_text(encoding="utf-8")
     assert "<nav" not in html.lower(), "Menu de navegação no topo é proibido"
     assert 'src=""' not in html, "Proibido <img src=''> fantasma"
-    assert "https://paulo-psi.github.io/Tudo_Isso_e_fe/" in html
+    assert "https://tudoissoefe.com.br/" in html
 
     # Garantir que referências locais são relativas (./) e não absolutas (/)
     local_refs = re.findall(r'(?:href|src)="([^"]+)"', html)
