@@ -526,6 +526,12 @@
 
   <script>
     (function () {
+      function trackEvent(eventName) {
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({ path: eventName, title: eventName, event: true });
+        }
+      }
+
       const PIX_PAYLOAD = document.getElementById("pix-code").value;
       const WHATSAPP_NUMBER = "5541984365153";
       const summaryEl = document.getElementById("selected-tier-summary");
@@ -555,7 +561,10 @@
       }
 
       radios.forEach((radio) => {
-        radio.addEventListener("change", () => updateSelection(radio));
+        radio.addEventListener("change", () => {
+          updateSelection(radio);
+          trackEvent("selecionar-apoio-" + radio.id);
+        });
         if (radio.checked) updateSelection(radio);
       });
 
